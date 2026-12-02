@@ -36,7 +36,7 @@ repos:
       - id: detect-secrets
         args: [--baseline, .secrets.baseline]
   - repo: https://github.com/crate-ci/typos
-    rev: ec1eb601fff9480611158c3eee8c278f614174b9 # pragma: allowlist secret
+    rev: 080a4670c2daa5e7c2c9dcfb1cf1484360848e6d # pragma: allowlist secret
     hooks:
       - id: typos
         args:
